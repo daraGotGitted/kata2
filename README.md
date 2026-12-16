@@ -28,6 +28,8 @@ Sin dependencias externas
   - Main | Clase principal estándar de un programa Java. ejecuta los métodos de las clases anteriores. 
 
 ## Enlace al vídeo explicativo de máximo 7 minutos
+https://www.youtube.com/watch?v=endY2rC-OHg
+
 ## Descripción breve de cómo se repitió la kata
 Como primera repetición de la Kata, se ha optado por una forma alternativa de tratar errores a la inicialmente propuesta. De esta forma se consigue un código más limpio,
 
